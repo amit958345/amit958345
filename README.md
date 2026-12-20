@@ -1,63 +1,57 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c1008,35:7c2d12,70:f97316,100:facc15&height=200&section=header&text=AMIT%20RANJAN%20SAHU&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL%20STACK%20DEVELOPMENT&descAlignY=58&descSize=13&animation=fadeIn" width="100%" alt="Profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160606,25:7f1d1d,55:dc2626,78:f97316,100:facc15&height=210&section=header&text=AMIT%20RANJAN%20SAHU&fontSize=42&fontColor=ffffff&fontAlignY=37&desc=SOFTWARE%20ENGINEERING%20%7C%20AI%2FML%20%7C%20FULL%20STACK%20DEVELOPMENT&descAlignY=58&descSize=13&animation=fadeIn" width="100%" alt="Crimson, orange and gold animated profile banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=FDE047&center=true&vCenter=true&width=750&lines=Software+Developer;AI+%2F+Machine+Learning+Enthusiast;Full+Stack+Developer;Building+Scalable+Software+Solutions;Engineering+Ideas+Into+Products" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=FACC15&center=true&vCenter=true&width=780&lines=Software+Developer;AI+%2F+Machine+Learning+Enthusiast;Full+Stack+Developer;Building+Scalable+Software+Solutions;Engineering+Ideas+Into+Products" alt="Animated typing introduction"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/B.Tech-CSE-7C2D12?style=for-the-badge&logo=google-scholar&logoColor=white" alt="BTech CSE"/>
-<img src="https://img.shields.io/badge/NIST%20University-Student-EA580C?style=for-the-badge&logo=academia&logoColor=white" alt="NIST University"/>
-<img src="https://img.shields.io/badge/Graduation-2027-F59E0B?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Graduation 2027"/>
-<img src="https://img.shields.io/badge/Location-Berhampur%2C%20Odisha-D97706?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+<img src="https://img.shields.io/badge/B.Tech-CSE-7F1D1D?style=for-the-badge&logo=google-scholar&logoColor=white" alt="BTech CSE"/>
+<img src="https://img.shields.io/badge/NIST%20University-Student-DC2626?style=for-the-badge&logo=academia&logoColor=white" alt="NIST University"/>
+<img src="https://img.shields.io/badge/Graduation-2027-F97316?style=for-the-badge&logo=google-scholar&logoColor=white" alt="Graduation 2027"/>
+<img src="https://img.shields.io/badge/Location-Berhampur%2C%20Odisha-FACC15?style=for-the-badge&logo=googlemaps&logoColor=black" alt="Berhampur Odisha"/>
 
 <br/><br/>
 
-<a href="https://github.com/amit958345?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore%20Repositories-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
-<a href="https://www.linkedin.com/in/amit-ranjan-sahu-952b46218/"><img src="https://img.shields.io/badge/LinkedIn-Connect-D97706?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:sahuamitranjan105@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7C2D12?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/amit958345"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/amit958345?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects"/></a>
+<a href="https://www.linkedin.com/in/amit-ranjan-sahu-952b46218/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-F97316?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:sahuamitranjan105@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-FACC15?style=for-the-badge&logo=gmail&logoColor=black" alt="Email"/></a>
+<a href="https://github.com/amit958345"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-7F1D1D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=amit958345&style=for-the-badge&color=F59E0B&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/amit958345?style=for-the-badge&color=D97706&label=FOLLOWERS" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/amit958345?style=for-the-badge&color=7C2D12&label=TOTAL+STARS" alt="Total stars"/>
+<img src="https://komarev.com/ghpvc/?username=amit958345&style=for-the-badge&color=F97316&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/amit958345?style=for-the-badge&color=DC2626&label=FOLLOWERS" alt="GitHub followers"/>
+<img src="https://img.shields.io/github/stars/amit958345?style=for-the-badge&color=FACC15&label=TOTAL+STARS" alt="GitHub stars"/>
 
 </div>
 
 ---
 
-## 01. About Me
+<h2 align="center"><img src="https://img.shields.io/badge/01-ABOUT%20ME-7F1D1D?style=for-the-badge&labelColor=160606" alt="01 About Me"/></h2>
 
 I'm a Computer Science and Engineering undergraduate at **NIST University**, focused on building reliable software systems, intelligent applications, and full-stack solutions.
 
-My interests lie at the intersection of **Software Engineering, Artificial Intelligence, Machine Learning, and Full Stack Development**.
+My interests lie at the intersection of **Software Engineering, Artificial Intelligence, Machine Learning, and Full Stack Development**. I enjoy turning technical concepts into practical applications through structured problem-solving, clean code, data-driven development, and continuous experimentation.
 
-I enjoy transforming technical concepts into practical applications through structured problem-solving, clean code, data-driven development, and continuous experimentation.
+**🔥 Engineering Interests**
+- **Software Engineering:** Maintainable, modular, and efficient code.
+- **AI & Machine Learning:** Predictive systems and intelligent data-driven applications.
+- **Full Stack Development:** Frontend and backend application development.
+- **Product Engineering:** Turning real-world problems into functional software.
+- **Continuous Learning:** Computer science fundamentals, DSA, and development practices.
 
-**My Engineering Interests**
-
-- **Software Engineering:** Writing maintainable, modular, and efficient code.
-- **AI & Machine Learning:** Developing predictive systems and intelligent data-driven applications.
-- **Full Stack Development:** Building applications using frontend and backend technologies.
-- **Product Engineering:** Converting real-world problems into functional software products.
-- **Continuous Learning:** Strengthening computer science fundamentals, DSA, and development practices.
-
-**Open To**
-
-- Software Development Engineering opportunities.
+**🎯 Open To**
+- Software development opportunities and internships.
 - AI/ML and Data Science internships.
 - Full Stack Development opportunities.
-- Collaborative engineering projects.
-- Open-source contributions.
+- Collaborative engineering projects and open-source contributions.
 
 ---
 
-## 02. Tech Stack
+<h2 align="center"><img src="https://img.shields.io/badge/02-TECH%20STACK-991B1B?style=for-the-badge&labelColor=160606" alt="02 Tech Stack"/></h2>
 
-### Programming Languages
-
+**🟥 Programming Languages**
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
@@ -65,16 +59,14 @@ I enjoy transforming technical concepts into practical applications through stru
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 </p>
 
-### Frontend Development
-
+**🟧 Frontend Development**
 <p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
 </p>
 
-### Backend & Databases
-
+**🟨 Backend & Databases**
 <p>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
 <img src="https://img.shields.io/badge/JSP-007396?style=for-the-badge" alt="JSP"/>
@@ -83,8 +75,7 @@ I enjoy transforming technical concepts into practical applications through stru
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 </p>
 
-### AI / ML & Data Science
-
+**🟥 AI / ML & Data Science**
 <p>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
@@ -93,11 +84,9 @@ I enjoy transforming technical concepts into practical applications through stru
 <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge" alt="XGBoost"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
 </p>
-
 `SHAP` · `TF-IDF` · `Data Preprocessing` · `Exploratory Data Analysis` · `Model Evaluation`
 
-### Tools & Development Environment
-
+**🟧 Tools & Development Environment**
 <p>
 <img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -105,13 +94,13 @@ I enjoy transforming technical concepts into practical applications through stru
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
 </p>
 
-### Currently Exploring
+**✨ Currently Exploring**
 
 `Generative AI` · `RAG` · `LangChain` · `Vector Databases` · `AI Engineering`
 
 ---
 
-## 03. AI / ML Expertise
+<h2 align="center"><img src="https://img.shields.io/badge/03-AI%20%2F%20ML%20EXPERTISE-C2410C?style=for-the-badge&labelColor=160606" alt="03 AI ML Expertise"/></h2>
 
 | Domain | Focus Areas | Practical Application |
 |:---|:---:|:---|
@@ -127,190 +116,120 @@ I enjoy transforming technical concepts into practical applications through stru
 
 ---
 
-## 04. Featured Projects
+<h2 align="center"><img src="https://img.shields.io/badge/04-FEATURED%20PROJECTS-DC2626?style=for-the-badge&labelColor=160606" alt="04 Featured Projects"/></h2>
 
-### 01. DiaPredict XAI — Diabetes Prediction & Risk Assessment
+**🔥 01. DiaPredict XAI — Diabetes Prediction & Risk Assessment**
 
 <details>
-<summary><b>Explore Project Details</b></summary>
+<summary><b>🟠 Explore DiaPredict Project Details</b></summary>
 
-**Project Overview**
+An explainable machine learning application designed to predict diabetes risk using patient health parameters while providing interpretable predictions through Explainable AI.
 
-An explainable machine learning application designed to predict diabetes risk using patient health parameters while providing interpretable model predictions through Explainable AI.
-
-**Technology Stack**
-
-`Python` `FastAPI` `React` `Scikit-learn` `SHAP` `SQLite` `JWT`
+**Technology Stack:** `Python` `FastAPI` `React` `Scikit-learn` `SHAP` `SQLite` `JWT`
 
 | Attribute | Details |
 |:---|:---|
-| Stack | FastAPI, React, Python, Scikit-learn |
 | Dataset | Pima Indians Diabetes Dataset — 768 records |
-| Performance | 72.08% reported dashboard accuracy |
+| Reported dashboard accuracy | 72.08% |
+| Models | Logistic Regression, Random Forest, Decision Tree, SVM, KNN |
+| Final model | Logistic Regression |
 | Security | JWT authentication and role-based access |
-| Features | Explainable predictions, risk assessment and history |
+| Features | Explainable predictions, risk assessment, history, CSV/PDF exports |
 | Repository | [View Source Code](https://github.com/amit958345/diabetes-prediction-major) |
 
-**Core Engineering Contributions**
-
-- Developed a machine learning pipeline with data preprocessing and feature scaling.
-- Implemented and compared five classification algorithms.
-- Selected Logistic Regression as the final model.
+**Core Contributions**
+- Developed a machine learning pipeline with preprocessing and feature scaling.
+- Compared five classification algorithms and selected Logistic Regression.
 - Integrated SHAP for global and individual prediction explanations.
-- Developed REST APIs using FastAPI.
-- Built a React dashboard with separate admin and user access.
-- Implemented prediction history and CSV/PDF report exports.
+- Developed REST APIs using FastAPI and a React dashboard.
+- Implemented admin/user access, prediction history, and report exports.
 - Added model insights and research visualization features.
-
-**Key Learning:** Machine learning integration, API architecture, model interpretability, authentication, and full-stack application development.
 
 </details>
 
-### 02. RecomAI — AI-Powered E-Commerce Product Recommendation System
+**🟠 02. RecomAI — AI-Powered E-Commerce Product Recommendation System**
 
 <details>
-<summary><b>Explore Project Details</b></summary>
-
-**Project Overview**
+<summary><b>🟠 Explore RecomAI Project Details</b></summary>
 
 A full-stack recommendation system that analyzes product information and recommends similar products using content-based filtering and TF-IDF vectorization.
 
-**Technology Stack**
-
-`Python` `Pandas` `NumPy` `Scikit-learn` `TF-IDF` `FastAPI` `React` `SQLite`
+**Technology Stack:** `Python` `Pandas` `NumPy` `Scikit-learn` `TF-IDF` `FastAPI` `React` `SQLite`
 
 | Attribute | Details |
 |:---|:---|
-| Stack | Python, FastAPI, React, SQLite |
 | Dataset | Initial working dataset of 5 sample products |
-| Implementation | TF-IDF feature matrix of 5 × 13 |
-| Similarity | Adidas and Puma returned for Nike with approximately 0.79 similarity |
+| TF-IDF matrix | 5 × 13 |
+| Similarity test | Adidas and Puma returned for Nike with approximately 0.79 similarity |
 | Features | Product recommendations, browsing and shopping cart |
 | Repository | [View Source Code](https://github.com/amit958345/RecomAI) |
 
-**Core Engineering Contributions**
-
+**Core Contributions**
 - Implemented content-based recommendation logic.
-- Used TF-IDF to transform product descriptions into numerical feature vectors.
+- Transformed product descriptions using TF-IDF.
 - Applied cosine similarity to calculate product relevance.
-- Developed REST API endpoints using FastAPI.
-- Integrated React frontend with backend services.
-- Implemented product browsing and shopping cart functionality.
-- Used SQLite for product data management.
-
-**Key Learning:** Recommendation algorithms, feature extraction, similarity measurement, API integration, and full-stack development.
+- Developed FastAPI endpoints and integrated a React frontend.
+- Implemented product browsing and shopping cart functionality using SQLite-backed product data.
 
 </details>
 
-### 03. Job Application Tracking System
+**🟡 03. Job Application Tracking System**
 
 <details>
-<summary><b>Explore Project Details</b></summary>
-
-**Project Overview**
+<summary><b>🟡 Explore Job Application Tracking System</b></summary>
 
 A Java-based application designed to manage and track job applications, company details, job roles, and application statuses.
 
-**Technology Stack**
+**Technology Stack:** `Java` `MySQL` `JDBC`
 
-`Java` `MySQL` `JDBC`
-
-| Attribute | Details |
-|:---|:---|
-| Stack | Java, MySQL, JDBC |
-| Purpose | Job application management |
-| Features | Company, role and application status tracking |
-| Database | MySQL |
-| Repository | [View Source Code](https://github.com/amit958345/Job-Application-Tracking-System) |
-
-**Core Engineering Contributions**
-
-- Developed a Java-based application management system.
-- Organized company and job application information.
-- Implemented database connectivity using JDBC.
-- Applied CRUD operations for managing application records.
-
-**Key Learning:** Java programming, JDBC connectivity, SQL operations, and database-driven application development.
+- Organizes company and job application information.
+- Uses JDBC for database connectivity.
+- Applies CRUD operations for managing application records.
+- Repository: [View Source Code](https://github.com/amit958345/Job-Application-Tracking-System)
 
 </details>
 
-### 04. Department-wise Production Tracking System
+**🟠 04. Department-wise Production Tracking System**
 
 <details>
-<summary><b>Explore Project Details</b></summary>
-
-**Project Overview**
+<summary><b>🟠 Explore Production Tracking System</b></summary>
 
 A software application focused on organizing and tracking production-related information across different departments.
 
-**Technology Stack**
+**Technology Stack:** `Java` `JSP` `Servlets` `MySQL`
 
-`Java` `JSP` `Servlets` `MySQL`
-
-| Attribute | Details |
-|:---|:---|
-| Stack | Java, JSP, Servlets, MySQL |
-| Purpose | Department-wise production monitoring |
-| Features | Production information management and reporting |
-| Database | MySQL |
-| Repository | Not publicly linked |
-
-**Core Engineering Focus**
-
-- Organizing department-wise production information.
-- Understanding enterprise application workflows.
-- Applying database-driven application development concepts.
-- Exploring structured backend application architecture.
-
-**Key Learning:** Enterprise application development, Java technologies, database integration, and workflow management.
+- Organizes department-wise production information.
+- Focuses on production monitoring and reporting.
+- Applies database-driven application development concepts.
+- Public repository link has not been provided.
 
 </details>
 
 ---
 
-## 05. Experience & Training
+<h2 align="center"><img src="https://img.shields.io/badge/05-EXPERIENCE%20%26%20TRAINING-EA580C?style=for-the-badge&labelColor=160606" alt="05 Experience and Training"/></h2>
 
-### Industrial Training — RINL, Visakhapatnam Steel Plant
+**🟥 Industrial Training — RINL, Visakhapatnam Steel Plant**
 
-**Organization:** Rashtriya Ispat Nigam Limited (RINL)
+- **Organization:** Rashtriya Ispat Nigam Limited (RINL)
+- **Dates:** 03 May 2026 – 30 May 2026
+- **Domain:** J2EE & Web 2.0 Technologies
+- Participated as part of a five-member student team.
+- Focus areas: enterprise Java technologies, web application development, backend concepts, and database-driven workflows.
 
-**Date Range:** 03 May 2026 – 30 May 2026
+**🟧 Competitive Programming Training — NIST University**
 
-**Domain:** J2EE & Web 2.0 Technologies
+- **Domain:** Advanced Competitive Programming Using C
+- Focus areas: logical reasoning, algorithmic thinking, and problem-solving using C.
 
-Participated in industrial training focused on enterprise Java technologies and web application development as part of a five-member student team.
+**🟨 Data Science Training — NIST University**
 
-**Scope of Learning**
-
-- Understanding enterprise application architecture.
-- Exploring Java-based web technologies.
-- Learning backend development concepts.
-- Understanding database-driven application workflows.
-- Collaborating on technical learning activities.
-
-**Skills:** `Java` `J2EE` `Web Development` `Team Collaboration`
-
-### Competitive Programming Training — NIST University
-
-**Domain:** Advanced Competitive Programming Using C
-
-Completed programming training focused on logical reasoning, algorithmic thinking, and problem-solving using C.
-
-**Skills:** `C` `DSA` `Algorithms` `Problem Solving`
-
-### Data Science Training — NIST University
-
-**Domain:** Data Science Visualization with Python
-
-Completed practical training covering data analysis and visualization concepts using Python.
-
-**Skills:** `Python` `Pandas` `NumPy` `Data Visualization`
+- **Domain:** Data Science Visualization with Python
+- Focus areas: data analysis and visualization using Python, Pandas, and NumPy.
 
 ---
 
-## 06. Achievements
-
-<div align="center">
+<h2 align="center"><img src="https://img.shields.io/badge/06-ACHIEVEMENTS-FACC15?style=for-the-badge&labelColor=160606" alt="06 Achievements"/></h2>
 
 | Recognition | Details |
 |:---|:---|
@@ -320,53 +239,36 @@ Completed practical training covering data analysis and visualization concepts u
 | Full Stack Development | Developed an AI-powered e-commerce recommendation application |
 | Competitive Programming | Completed advanced C programming training at NIST University |
 
-</div>
+---
+
+<h2 align="center"><img src="https://img.shields.io/badge/07-CERTIFICATIONS-DC2626?style=for-the-badge&labelColor=160606" alt="07 Certifications"/></h2>
+
+<p>
+<a href="https://www.theforage.com/"><img src="https://img.shields.io/badge/FORAGE-Tata%20GenAI%20Powered%20Data%20Analytics-7F1D1D?style=for-the-badge" alt="Forage Tata GenAI Powered Data Analytics"/></a>
+<a href="https://skillsbuild.org/"><img src="https://img.shields.io/badge/IBM-SkillBuild%20AI-DC2626?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM SkillBuild AI"/></a>
+<a href="https://www.netacad.com/"><img src="https://img.shields.io/badge/CISCO-Data%20Science%20Using%20Python-EA580C?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Data Science using Python"/></a>
+<a href="https://www.isro.gov.in/"><img src="https://img.shields.io/badge/ISRO-AI%2FML%20for%20Geodata%20Analysis-F59E0B?style=for-the-badge" alt="ISRO AI ML for Geodata Analysis"/></a>
+</p>
 
 ---
 
-## 07. Certifications
-
-### Forage
-
-<a href="https://www.theforage.com/">
-<img src="https://img.shields.io/badge/Forage-Tata%20GenAI%20Powered%20Data%20Analytics-7C2D12?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Tata GenAI Powered Data Analytics"/>
-</a>
-
-### IBM SkillBuild
-
-<a href="https://skillsbuild.org/">
-<img src="https://img.shields.io/badge/IBM-SkillBuild%20AI-D97706?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM SkillBuild AI"/>
-</a>
-
-### Cisco
-
-<a href="https://www.netacad.com/">
-<img src="https://img.shields.io/badge/Cisco-Data%20Science%20Using%20Python-7C2D12?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Data Science Using Python"/>
-</a>
-
-### ISRO
-
-<a href="https://www.isro.gov.in/">
-<img src="https://img.shields.io/badge/ISRO-AI%2FML%20for%20Geodata%20Analysis-D97706?style=for-the-badge" alt="ISRO AI/ML for Geodata Analysis"/>
-</a>
-
----
-
-## 08. GitHub Analytics
+<h2 align="center"><img src="https://img.shields.io/badge/08-GITHUB%20ANALYTICS-F97316?style=for-the-badge&labelColor=160606" alt="08 GitHub Analytics"/></h2>
 
 <div align="center">
 
-<img src="github-metrics.svg" width="100%" alt="Amit's GitHub Metrics"/>
+<!-- Keep this generated file name unchanged: it is produced by .github/workflows/update-stats.yml -->
+<img src="github-metrics.svg" width="100%" alt="GitHub metrics generated by GitHub Actions"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=amit958345&theme=gruvbox&hide_border=true" alt="GitHub Contribution Streak"/>
+<!-- Existing contribution streak service retained -->
+<img width="65%" src="https://streak-stats.demolab.com?user=amit958345&theme=gruvbox&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
 
-## 09. Current Focus
+<h2 align="center"><img src="https://img.shields.io/badge/09-CURRENT%20FOCUS-FACC15?style=for-the-badge&labelColor=160606" alt="09 Current Focus"/></h2>
 
 ```yaml
 profile:
@@ -407,7 +309,7 @@ open_to:
 
 ---
 
-## 10. Connect With Me
+<h2 align="center"><img src="https://img.shields.io/badge/10-CONNECT%20WITH%20ME-EA580C?style=for-the-badge&labelColor=160606" alt="10 Connect With Me"/></h2>
 
 <div align="center">
 
@@ -415,27 +317,16 @@ open_to:
 
 <br/>
 
-<a href="mailto:sahuamitranjan105@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact%20Me-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/amit-ranjan-sahu-952b46218/">
-<img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-D97706?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://github.com/amit958345">
-<img src="https://img.shields.io/badge/GitHub-Explore%20Repositories-7C2D12?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://instagram.com/mikasha.xyz">
-<img src="https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
+<a href="mailto:sahuamitranjan105@gmail.com"><img src="https://img.shields.io/badge/GMAIL-Contact%20Me-7F1D1D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/amit-ranjan-sahu-952b46218/"><img src="https://img.shields.io/badge/LINKEDIN-Professional%20Network-DC2626?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/amit958345"><img src="https://img.shields.io/badge/GITHUB-Explore%20Repositories-EA580C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://instagram.com/mikasha.xyz"><img src="https://img.shields.io/badge/INSTAGRAM-Follow%20Me-F59E0B?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram"/></a>
 
 </div>
 
 ---
 
-## 11. Footer
+<h2 align="center"><img src="https://img.shields.io/badge/11-FOOTER-FACC15?style=for-the-badge&labelColor=160606" alt="11 Footer"/></h2>
 
 <div align="center">
 
@@ -443,7 +334,7 @@ open_to:
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1c1008,35:7c2d12,70:f97316,100:facc15&height=120&section=footer" width="100%" alt="Footer banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:160606,25:7f1d1d,55:dc2626,78:f97316,100:facc15&height=130&section=footer" width="100%" alt="Crimson orange and gold animated footer"/>
 
 **© 2026 Amit Ranjan Sahu | Software Engineering · AI/ML · Full Stack Development**
 
